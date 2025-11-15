@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FoodTrack</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Add</string>
+    <string name="title_notifications">Saved Meals</string>
+    <string name="title_profile">Profile</string>
+</resources>

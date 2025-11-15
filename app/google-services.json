@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396658588675",
+    "project_id": "foodtrack-pentagon",
+    "storage_bucket": "foodtrack-pentagon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396658588675:android:abc0574ee439f1329c2236",
+        "android_client_info": {
+          "package_name": "com.example.foodtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1gC7Hzw9HkJs688u3SYcMzw0JwROPGtg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <!-- Home tab -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.foodtrack.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Dashboard tab -->
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.example.foodtrack.ui.dashboard.AddFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_add" />
+
+    <!-- Notifications tab -->
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.foodtrack.ui.notifications.SavedMealsFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_saved_meals" />
+
+    <!-- Profile tab -->
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.foodtrack.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile">
+
+        <!-- Actions from Profile to Settings fragments -->
+        <action
+            android:id="@+id/action_profileFragment_to_accountSettingsFragment"
+            app:destination="@id/accountSettingsFragment" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_personalInfoFragment"
+            app:destination="@id/personalInfoFragment" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_otherSettingsFragment"
+            app:destination="@id/otherSettingsFragment" />
+    </fragment>
+
+    <!-- Account Settings -->
+    <fragment
+        android:id="@+id/accountSettingsFragment"
+        android:name="com.example.foodtrack.ui.profile.AccountSettingsFragment"
+        android:label="Account Settings"
+        tools:layout="@layout/fragment_account_settings" />
+
+    <!-- Personal Info -->
+    <fragment
+        android:id="@+id/personalInfoFragment"
+        android:name="com.example.foodtrack.ui.profile.PersonalInfoFragment"
+        android:label="Personal Info"
+        tools:layout="@layout/fragment_personal_info" />
+
+    <!-- Other Settings -->
+    <fragment
+        android:id="@+id/otherSettingsFragment"
+        android:name="com.example.foodtrack.ui.profile.OtherSettingsFragment"
+        android:label="Other Settings"
+        tools:layout="@layout/fragment_other_settings" />
+
+</navigation>
